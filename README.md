@@ -1,4 +1,4 @@
-# UE23CS4XX : Cloud Computing Laboratory
+# UE23CS351B : Cloud Computing Laboratory
 
 This repository contains code, documentation, configurations, and detailed notes for the laboratory exercises conducted during the sixth semester as part of the Cloud Computing course.
 
@@ -17,7 +17,7 @@ The repository is structured into lab folders for hands-on exercises and supplem
 - Lab6: Monitoring, logging, and observability activities.
 - Lab7: Security, IAM, and access control experiments.
 - Lab8: Advanced cloud workflows and integration tasks.
-- Portfolio: Consolidated lab submissions, reports, and supporting documents.
+- Portfolio: Basic HTML/CSS portfolio template for web concentration students.
 
 ## About the Course
 
